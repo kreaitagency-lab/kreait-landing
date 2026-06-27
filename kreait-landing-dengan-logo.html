@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KreaIT Agency - Transformasi Digital Pemerintah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+        .gradient-hero {
+            background: linear-gradient(135deg, #1F4788 0%, #1a3a6b 50%, #0f2847 100%);
+        }
+        .floating-blob-1 {
+            animation: float 6s ease-in-out infinite;
+        }
+        .floating-blob-2 {
+            animation: float 8s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .hover-scale {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-scale:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        .logo-svg {
+            max-width: 50px;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-3">
+                    <!-- SVG Logo -->
+                    <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background circle -->
+                        <circle cx="50" cy="50" r="48" fill="#1F4788" stroke="#00D084" stroke-width="2"/>
+                        
+                        <!-- "K" shape -->
+                        <g fill="#00D084">
+                            <!-- Vertical line of K -->
+                            <rect x="25" y="28" width="8" height="44" rx="4"/>
+                            <!-- Top diagonal of K -->
+                            <polygon points="33,28 67,50 33,50"/>
+                            <!-- Bottom diagonal of K -->
+                            <polygon points="33,50 67,72 33,72"/>
+                        </g>
+                    </svg>
+                    
+                    <div class="text-xl md:text-2xl font-bold">
+                        <span class="text-blue-900">Krea</span><span class="text-green-500">IT</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex gap-8">
+                    <a href="#about" class="text-gray-700 hover:text-blue-900 font-medium transition">Tentang</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-900 font-medium transition">Layanan</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-blue-900 font-medium transition">Portfolio</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-900 font-medium transition">Kontak</a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="md:hidden text-blue-900" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="md:hidden hidden pb-4 space-y-3 border-t border-gray-200 pt-4">
+                <a href="#about" class="block text-gray-700 hover:text-blue-900 font-medium py-2">Tentang</a>
+                <a href="#services" class="block text-gray-700 hover:text-blue-900 font-medium py-2">Layanan</a>
+                <a href="#portfolio" class="block text-gray-700 hover:text-blue-900 font-medium py-2">Portfolio</a>
+                <a href="#contact" class="block text-gray-700 hover:text-blue-900 font-medium py-2">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-hero text-white py-20 md:py-32 relative overflow-hidden">
+        <!-- Animated Background -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 right-20 w-72 h-72 bg-green-500 rounded-full blur-3xl floating-blob-1"></div>
+            <div class="absolute -bottom-8 left-20 w-72 h-72 bg-blue-300 rounded-full blur-3xl floating-blob-2"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center space-y-6">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    Transformasi Digital <br>Pemerintah Dimulai di Sini
+                </h1>
+                <p class="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+                    Mitra terpercaya yang mengintegrasikan teknologi & kreativitas untuk meningkatkan layanan publik Indonesia
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+                    <a href="https://wa.me/6285111221584" target="_blank" class="inline-flex items-center justify-center bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-8 rounded-lg transition transform hover:scale-105">
+                        <i class="fas fa-whatsapp mr-2"></i> Hubungi via WhatsApp
+                    </a>
+                    <a href="#portfolio" class="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-blue-900 font-bold py-4 px-8 rounded-lg transition">
+                        Lihat Portfolio <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 md:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-6">
+                        Kami Memahami Tantangan Transformasi Digital Pemerintah
+                    </h2>
+                    <p class="text-gray-700 text-lg mb-4 leading-relaxed">
+                        Era transformasi digital menuntut pemerintah untuk bergerak lebih responsif, adaptif, dan inklusif. KreaIT Agency adalah mitra transformasi digital terpercaya bagi Pemerintah Daerah di Indonesia.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-4 leading-relaxed">
+                        Kami mengintegrasikan solusi teknologi informasi dan kreativitas komunikasi untuk mendukung perbaikan mutu pelayanan publik secara berkelanjutan.
+                    </p>
+                    <p class="text-gray-700 text-lg leading-relaxed">
+                        Dengan pengalaman mendampingi berbagai instansi pemerintah, kami berkomitmen membantu meningkatkan indeks pemerintahan digital (SPBE) sekaligus menghadirkan pelayanan publik yang berorientasi pada masyarakat.
+                    </p>
+                </div>
+                
+                <!-- Visi & Misi Card -->
+                <div class="bg-white rounded-2xl p-10 shadow-lg border-l-4 border-green-500">
+                    <h3 class="text-2xl font-bold text-blue-900 mb-3">Visi Kami</h3>
+                    <p class="text-green-600 text-xl font-bold mb-6">
+                        "Where Government & Communities Thrive Digitally"
+                    </p>
+                    <p class="text-gray-700 mb-8 text-lg">
+                        Menjadi ruang kolaborasi terdepan untuk pemerintah dan masyarakat tumbuh bersama secara digital
+                    </p>
+                    
+                    <h3 class="text-xl font-bold text-blue-900 mb-4">Misi Kami</h3>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Mengembangkan ekosistem website dan aplikasi yang aman dan user-friendly</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mr-3 mt-1"></i>
+                            <span class="text-gray-700">Mengoptimalkan manajemen media sosial instansi pemerintahan</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Layanan Utama Kami</h2>
+                <p class="text-xl text-gray-600">Solusi komprehensif untuk transformasi digital pemerintah</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Service 1 -->
+                <div class="hover-scale bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-8 border border-blue-200">
+                    <div class="w-16 h-16 bg-blue-900 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-shield-alt text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-blue-900 mb-4">Apps & Website Building</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Mengembangkan ekosistem website dan aplikasi yang aman, integratif, dan user-friendly untuk menyederhanakan birokrasi dan meningkatkan efisiensi layanan publik.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                            <span>Integratif & Aman</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                            <span>User-Friendly Interface</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                            <span>Scalable Architecture</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="hover-scale bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-8 border border-green-200">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-blue-900 mb-4">Social Media Growth</h3>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Mengoptimalkan manajemen media sosial instansi pemerintahan sebagai ruang interaksi yang transparan, responsif, dan edukatif dengan masyarakat.
+                    </p>
+                    <div class="space-y-3">
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                            <span>Transparansi & Responsivitas</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                            <span>Engagement Terhadap Komunitas</span>
+                        </div>
+                        <div class="flex items-center text-gray-700">
+                            <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                            <span>Content Strategy Efektif</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 md:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">Portfolio & Track Record</h2>
+                <p class="text-xl text-gray-600">Solusi nyata yang telah mengubah cara pemerintah melayani masyarakat</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Case Study 1 -->
+                <div class="hover-scale bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="h-2 bg-gradient-to-r from-blue-900 to-green-500"></div>
+                    <div class="p-8">
+                        <div class="inline-block bg-blue-100 text-blue-900 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                            Dinas Kesehatan
+                        </div>
+                        <h3 class="text-2xl font-bold text-blue-900 mb-3">CeKGO (Cek Kesehatan Gratis Online)</h3>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-2">Challenge:</h4>
+                            <p class="text-gray-700">Penumpukan arsip fisik dan sulitnya tracking data kesehatan masyarakat</p>
+                        </div>
+
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-2">Solusi:</h4>
+                            <p class="text-gray-700">Aplikasi web/mobile dengan dashboard terintegrasi untuk digitalisasi skrining kesehatan</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-3">Hasil:</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                    Digitalisasi skrining gizi, mata, gigi, kesehatan umum
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                    Database elektronik yang aman dan terpercaya
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                    Tracking wilayah secara real-time
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-green-500 rounded-full mr-3"></div>
+                                    Deteksi dini risiko stunting dan karies
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case Study 2 -->
+                <div class="hover-scale bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <div class="h-2 bg-gradient-to-r from-green-500 to-blue-900"></div>
+                    <div class="p-8">
+                        <div class="inline-block bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-bold mb-4">
+                            Dinas Sosial
+                        </div>
+                        <h3 class="text-2xl font-bold text-blue-900 mb-3">Aplikasi Survei Kemiskinan</h3>
+                        
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-2">Challenge:</h4>
+                            <p class="text-gray-700">Akurasi data kemiskinan dan risiko salah sasaran bantuan sosial</p>
+                        </div>
+
+                        <div class="mb-6">
+                            <h4 class="font-bold text-gray-900 mb-2">Solusi:</h4>
+                            <p class="text-gray-700">Web/mobile app berbasis by name by address (BNBA) dengan validasi presisi</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-gray-900 mb-3">Hasil:</h4>
+                            <ul class="space-y-2">
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                                    Pendataan presisi dari makro ke mikro
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                                    Validasi foto hunian & geotagging lokasi
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                                    Data terstruktur & akuntabel
+                                </li>
+                                <li class="flex items-center text-gray-700">
+                                    <div class="w-2 h-2 bg-blue-900 rounded-full mr-3"></div>
+                                    Eliminasi tumpukan berkas manual
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-4">
+                    Kenapa Pemerintah Pilih KreaIT Agency?
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="hover-scale text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-shield-alt text-blue-900 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-blue-900 mb-2">SPBE Compliant</h3>
+                    <p class="text-gray-700">Memahami regulasi & standar Sistem Pemerintahan Berbasis Elektronik</p>
+                </div>
+
+                <div class="hover-scale text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-users text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-blue-900 mb-2">User-Centric</h3>
+                    <p class="text-gray-700">Fokus pada user experience & accessibility untuk semua kalangan</p>
+                </div>
+
+                <div class="hover-scale text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-chart-line text-blue-900 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-blue-900 mb-2">Proven Track Record</h3>
+                    <p class="text-gray-700">Pengalaman nyata dengan berbagai instansi pemerintah & daerah</p>
+                </div>
+
+                <div class="hover-scale text-center p-6">
+                    <div class="w-20 h-20 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-leaf text-green-600 text-3xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-blue-900 mb-2">Sustainable</h3>
+                    <p class="text-gray-700">Komitmen pada kualitas & keberlanjutan jangka panjang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 md:py-32 bg-gradient-to-r from-blue-900 to-blue-800 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                Siap untuk Transformasi Digital Instansi Anda?
+            </h2>
+            <p class="text-xl text-blue-100 mb-8">
+                Hubungi kami hari ini dan mulai perjalanan digital transformation bersama KreaIT Agency
+            </p>
+            <a href="https://wa.me/6285111221584" target="_blank" class="inline-flex items-center bg-green-500 hover:bg-green-600 text-white font-bold py-4 px-10 rounded-lg transition transform hover:scale-105 text-lg">
+                <i class="fas fa-whatsapp mr-3"></i> Hubungi Kami via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact" class="bg-blue-950 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="48" fill="#00D084" stroke="#FFFFFF" stroke-width="2"/>
+                            <g fill="#1F4788">
+                                <rect x="25" y="28" width="8" height="44" rx="4"/>
+                                <polygon points="33,28 67,50 33,50"/>
+                                <polygon points="33,50 67,72 33,72"/>
+                            </g>
+                        </svg>
+                        <h3 class="text-xl font-bold">
+                            <span class="text-green-400">Krea</span>IT Agency
+                        </h3>
+                    </div>
+                    <p class="text-blue-100">
+                        Mitra transformasi digital terpercaya untuk pemerintah daerah di Indonesia
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-blue-100">
+                        <li><i class="fas fa-phone mr-2 text-green-400"></i> <a href="https://wa.me/6285111221584" class="text-green-400 hover:text-green-300">0851 1122 1584</a></li>
+                        <li><i class="fas fa-envelope mr-2 text-green-400"></i> <a href="mailto:kreait.agency@gmail.com" class="text-green-400 hover:text-green-300">kreait.agency@gmail.com</a></li>
+                        <li><i class="fab fa-instagram mr-2 text-green-400"></i> <a href="https://instagram.com/kreait.agency" target="_blank" class="text-green-400 hover:text-green-300">@kreait.agency</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Layanan</h4>
+                    <ul class="space-y-2 text-blue-100">
+                        <li><i class="fas fa-check mr-2 text-green-400"></i> Apps & Website Building</li>
+                        <li><i class="fas fa-check mr-2 text-green-400"></i> Social Media Growth</li>
+                        <li><i class="fas fa-check mr-2 text-green-400"></i> Digital Transformation</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-blue-800 pt-8 text-center text-blue-300">
+                <p>© 2024 KreaIT Agency. Digitalisasi layanan publik yang mudah.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('#mobileMenu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileMenu').classList.add('hidden');
+            });
+        });
+    </script>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"305641585f3841538508659aa3d2ee40","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
